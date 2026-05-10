@@ -69,7 +69,7 @@ class CouponController:
         self._coupons[code.upper()] = {
             "discount_percent": float(discount_percent),
             "min_bill": float(min_bill),
-            "max_discount": max_discount if max_discount is None else float(max_discount),
+            "max_discount": float(max_discount) if max_discount is not None else None,
             "active": bool(active),
         }
 
